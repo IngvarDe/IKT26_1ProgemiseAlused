@@ -20,16 +20,18 @@
                     int count = 0;
                     while (sr.EndOfStream == false)
                     {
-
+                        ++count;  //lisab ühe numbri juurde
                         line = sr.ReadLine();
-                        //Length loeb tähemärkide arvu
-                        Console.WriteLine(line + " " + line.Length);
+                        //Length loeb tähemärkide arvu muutujas line
+                        Console.WriteLine(count + " "+ line + " " + line.Length);
                     }
+                    sr.Close(); //faili lugemise lõpetamine
                 }
             }
             catch (Exception e)
             {
-
+                Console.WriteLine("Faili ei saa lugeda");
+                Console.WriteLine(e.Message);
                 throw;
             }
         }
