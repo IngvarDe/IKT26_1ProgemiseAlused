@@ -11,10 +11,13 @@ namespace FindWord
             Console.WriteLine("Sisesta otsitav sõna");
             Console.WriteLine("Kasuta formaati: s--a, " +
                 "kus - tähistab tundmatut tähte");
-
+            
             string input = Console.ReadLine();
             //WordFinder meetod on vaja välja kutsuda
-
+            //kui meetodil on parameeter, siis see eeldab välja kutsumisel ka parameetrit
+            //milleks antud juhul on input
+            //lisaks sellel ootab ka sama andmetüübina
+            WordFinder(input);
         }
 
         private static void WordFinder(string choice)
